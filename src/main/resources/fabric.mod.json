@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "totemscroll",
+  "version": "1.0.0",
+  "name": "Totem Scroll",
+  "description": "Scroll onto a totem in your hotbar and it swaps into your offhand.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.totemscroll.TotemScroll"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "~1.21.11", "fabric-api": "*" }
+}
